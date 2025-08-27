@@ -24,3 +24,51 @@ pip install -r requirements.txt
 
 # Ejecuta un escaneo de ejemplo
 python -m metahound.cli scan ./samples --out report.html
+
+---
+
+📦 Instalación para desarrollo
+
+Clonar el repositorio:
+
+git clone "https://github.com/TuUsuario/MetaHound.git"
+cd MetaHound
+
+---
+
+Crear entorno virtual e instalar dependencias:
+
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+
+---
+
+Ejecutar pruebas con muestras:
+
+python -m metahound.cli scan ./samples --out report.html
+
+
+---
+
+🛡️ Ejemplo de hallazgos
+
+Emails: usuario@empresa.com
+
+Autor: Microsoft Word
+
+Fechas sensibles: 2025-08-27
+
+Nivel de riesgo: 🔴 Alto
+
+---
+
+👨‍💻 Autor
+
+Desarrollado Ev4PC
+
+📌 Proyecto orientado a Ciberseguridad / Forense / OSINT
+
+📜 Licencia
+
+Este proyecto está bajo licencia MIT
