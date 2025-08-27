@@ -1,7 +1,7 @@
 # 🐾 MetaHound
 
-**MetaHound** es una herramienta de **auditoría inteligente de metadatos** para documentos y archivos multimedia.  
-Permite detectar **información sensible oculta** (usuarios, emails, rutas, fechas, IPs, etc.) y calcular un **riesgo automático** con scoring de severidad.
+**MetaHound** es una herramienta de auditoría inteligente de metadatos para documentos y archivos multimedia.  
+Permite detectar información sensible oculta (usuarios, emails, rutas, fechas, IPs, etc.) y calcular un riesgo automático con scoring de severidad.
 
 ---
 
@@ -67,8 +67,8 @@ Nivel de riesgo: 🔴 Alto
 
 Desarrollado Ev4PC
 
+---
+
 📌 Proyecto orientado a Ciberseguridad / Forense / OSINT
 
-📜 Licencia
-
-Este proyecto está bajo licencia MIT
+📜 Licencia MIT
