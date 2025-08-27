@@ -1,0 +1,5 @@
+path,type,hash,risk_level,risk_score,risk_profile,emails,usernames,paths,ipv4,dates
+samples\500kb.png,.png,d88feb3bd1f475d48d7d44230b050c3065a0420f7734f32db325604212e92100,low,0,normal,,,,,
+samples\Document.pdf,.pdf,5f3b6682f11f224b49b6ebebba4d9bf0a069394529650f64c1c989ff98b5ec7f,high,100,normal,pruebasmvirtual@outlook.es,pruebasmvirtual@outlook.es; Microsoft Word,,,D:20250826152959-07'00'
+samples\Free_Test_Data_117KB_JPG.jpg,.jpg,a9448939c5816f5b42a5f5c155f8af6e6032615a8b017d7d4a1c49bd0c92c16a,low,0,normal,,,,,
+samples\sample1.docx,.docx,269329fc7ae54b3f289b3ac52efde387edc2e566ef9a48d637e841022c7e0eab,medium,70,normal,,Kovid Goyal; kovid,,,2013-06-05 07:56:00+00:00; 2013-06-20 06:14:00+00:00

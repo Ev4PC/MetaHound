@@ -1,0 +1,168 @@
+[
+  {
+    "path": "samples\\500kb.png",
+    "hash": "d88feb3bd1f475d48d7d44230b050c3065a0420f7734f32db325604212e92100",
+    "type": ".png",
+    "metadata": {
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": "5990x6078"
+    },
+    "risk": {
+      "score": 0,
+      "level": "low",
+      "findings": {
+        "emails": [],
+        "usernames": [],
+        "paths": [],
+        "ipv4": [],
+        "dates": [],
+        "keys": []
+      },
+      "profile": "normal",
+      "thresholds": {
+        "HIGH": 80,
+        "MEDIUM": 35
+      },
+      "weights": {
+        "email": 40,
+        "username": 25,
+        "path": 25,
+        "ipv4": 25,
+        "date": 10
+      }
+    }
+  },
+  {
+    "path": "samples\\Document.pdf",
+    "hash": "5f3b6682f11f224b49b6ebebba4d9bf0a069394529650f64c1c989ff98b5ec7f",
+    "type": ".pdf",
+    "metadata": {
+      "Author": "pruebasmvirtual@outlook.es",
+      "Creator": "Microsoft Word",
+      "CreationDate": "D:20250826152959-07'00'",
+      "ModDate": "D:20250826152959-07'00'",
+      "pages": 1
+    },
+    "risk": {
+      "score": 100,
+      "level": "high",
+      "findings": {
+        "emails": [
+          "pruebasmvirtual@outlook.es"
+        ],
+        "usernames": [
+          "pruebasmvirtual@outlook.es",
+          "Microsoft Word"
+        ],
+        "paths": [],
+        "ipv4": [],
+        "dates": [
+          "D:20250826152959-07'00'"
+        ],
+        "keys": [
+          "Author",
+          "Creator",
+          "CreationDate",
+          "ModDate"
+        ]
+      },
+      "profile": "normal",
+      "thresholds": {
+        "HIGH": 80,
+        "MEDIUM": 35
+      },
+      "weights": {
+        "email": 40,
+        "username": 25,
+        "path": 25,
+        "ipv4": 25,
+        "date": 10
+      }
+    }
+  },
+  {
+    "path": "samples\\Free_Test_Data_117KB_JPG.jpg",
+    "hash": "a9448939c5816f5b42a5f5c155f8af6e6032615a8b017d7d4a1c49bd0c92c16a",
+    "type": ".jpg",
+    "metadata": {
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": "2404x2560"
+    },
+    "risk": {
+      "score": 0,
+      "level": "low",
+      "findings": {
+        "emails": [],
+        "usernames": [],
+        "paths": [],
+        "ipv4": [],
+        "dates": [],
+        "keys": []
+      },
+      "profile": "normal",
+      "thresholds": {
+        "HIGH": 80,
+        "MEDIUM": 35
+      },
+      "weights": {
+        "email": 40,
+        "username": 25,
+        "path": 25,
+        "ipv4": 25,
+        "date": 10
+      }
+    }
+  },
+  {
+    "path": "samples\\sample1.docx",
+    "hash": "269329fc7ae54b3f289b3ac52efde387edc2e566ef9a48d637e841022c7e0eab",
+    "type": ".docx",
+    "metadata": {
+      "title": "DOCX Demo",
+      "creator": "Kovid Goyal",
+      "last_modified_by": "kovid",
+      "revision": 79,
+      "created": "2013-06-05 07:56:00+00:00",
+      "modified": "2013-06-20 06:14:00+00:00",
+      "keywords": "calibre, docs, ebook, conversion",
+      "comments": "Demonstration of DOCX support in calibre"
+    },
+    "risk": {
+      "score": 70,
+      "level": "medium",
+      "findings": {
+        "emails": [],
+        "usernames": [
+          "Kovid Goyal",
+          "kovid"
+        ],
+        "paths": [],
+        "ipv4": [],
+        "dates": [
+          "2013-06-05 07:56:00+00:00",
+          "2013-06-20 06:14:00+00:00"
+        ],
+        "keys": [
+          "creator",
+          "last_modified_by",
+          "created",
+          "modified"
+        ]
+      },
+      "profile": "normal",
+      "thresholds": {
+        "HIGH": 80,
+        "MEDIUM": 35
+      },
+      "weights": {
+        "email": 40,
+        "username": 25,
+        "path": 25,
+        "ipv4": 25,
+        "date": 10
+      }
+    }
+  }
+]
